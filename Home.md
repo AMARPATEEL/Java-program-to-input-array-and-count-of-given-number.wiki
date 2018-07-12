@@ -4,7 +4,7 @@ Welcome to the Java-program-to-input-array-and-count-of-given-number wiki!
 
 ## JAVA PROGRAM
 
-_import java.util.Scanner;
+import java.util.Scanner;
 public class Array_2
 {
 	public static void main(String [] args)
@@ -35,7 +35,7 @@ public class Array_2
 		System.out.println("no of occurence:"+count);
 	}
         
-}_
+}
 
 OUTPUT:
 Enter length of array:**10**
