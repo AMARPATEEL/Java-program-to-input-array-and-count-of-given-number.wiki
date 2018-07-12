@@ -9,7 +9,7 @@ public class Array_2
 {
 	public static void main(String [] args)
 	{
-		int n,i,a;
+		int n,i,a,count=0;
 		Scanner Scan=new Scanner(System.in);
 		System.out.print("Enter length of array:");
 		n=Scan.nextInt();
